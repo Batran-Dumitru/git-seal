@@ -1,5 +1,5 @@
 # Records docs/terminal.mp4 from one live 1Claw run: vhs docs/demo.tape (from the repo root).
-# The published docs/demo.mp4 wraps this clip in an animated intro and outro with music.
+# docs/demo.gif is made from this clip.
 Output docs/terminal.mp4
 Set Shell bash
 Set FontSize 18

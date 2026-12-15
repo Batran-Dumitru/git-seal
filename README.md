@@ -4,8 +4,6 @@ Keep `prod.env` in git without showing it to everyone who can clone. Files you c
 
 ![demo](docs/demo.gif)
 
-[Full video with sound](docs/demo.mp4)
-
 ## Why I built this
 
 _Build log #17._
