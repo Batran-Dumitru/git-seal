@@ -1,0 +1,8 @@
+node_modules/
+.env*
+!.env.example
+.1claw/
+.claude/
+CLAUDE.md
+AGENTS.md
+docs/terminal.mp4

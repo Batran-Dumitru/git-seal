@@ -1,0 +1,26 @@
+{
+  "name": "git-seal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Encrypted files inside a normal git repo, with the key in a 1Claw vault",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "git-seal": "src/cli.ts"
+  },
+  "scripts": {
+    "git-seal": "node --env-file-if-exists=.env src/cli.ts",
+    "build": "tsc --noEmit",
+    "test": "node --test test/git-seal.test.ts",
+    "smoke": "ONECLAW_SMOKE=1 node --env-file-if-exists=.env --test test/smoke.test.ts"
+  },
+  "dependencies": {
+    "@1claw/sdk": "^0.63.24"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
